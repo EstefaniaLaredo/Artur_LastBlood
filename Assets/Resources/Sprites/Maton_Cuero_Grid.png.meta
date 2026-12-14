@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: 0f40f8e03ef968d4182b8935e7a53d3c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3432810624575036098
+    second: Maton_Cuero_Grid_0
+  - first:
+      213: -3212344885980646065
+    second: Maton_Cuero_Grid_1
+  - first:
+      213: -2141008209788161481
+    second: Maton_Cuero_Grid_2
+  - first:
+      213: -9207228271211456429
+    second: Maton_Cuero_Grid_3
+  - first:
+      213: 1777362151346774218
+    second: Maton_Cuero_Grid_4
+  - first:
+      213: -810645891152476108
+    second: Maton_Cuero_Grid_5
+  - first:
+      213: -5845273129174499603
+    second: Maton_Cuero_Grid_6
+  - first:
+      213: -2083403521715256370
+    second: Maton_Cuero_Grid_7
+  - first:
+      213: 3549160844865567853
+    second: Maton_Cuero_Grid_8
+  - first:
+      213: -1658903293375251136
+    second: Maton_Cuero_Grid_9
+  - first:
+      213: -4145163975943995264
+    second: Maton_Cuero_Grid_10
+  - first:
+      213: 5416815398804341691
+    second: Maton_Cuero_Grid_11
+  - first:
+      213: 2171357068691203900
+    second: Maton_Cuero_Grid_12
+  - first:
+      213: -5319702802514738548
+    second: Maton_Cuero_Grid_13
+  - first:
+      213: 5664927783886475242
+    second: Maton_Cuero_Grid_14
+  - first:
+      213: -4950193454647675307
+    second: Maton_Cuero_Grid_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Maton_Cuero_Grid_0
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 266
+        width: 94
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca5bf2431bc3af20800000000000000
+      internalID: 3432810624575036098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Cuero_Grid_1
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 265
+        width: 79
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45b41f88557b63d0800000000000000
+      internalID: -3212344885980646065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Cuero_Grid_2
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 265
+        width: 116
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732b162706c9942e0800000000000000
+      internalID: -2141008209788161481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Cuero_Grid_3
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 265
+        width: 67
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358d1885baa593080800000000000000
+      internalID: -9207228271211456429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Cuero_Grid_4
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 265
+        width: 122
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0af34b5757aa810800000000000000
+      internalID: 1777362151346774218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Cuero_Grid_5
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 266
+        width: 97
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4380a336bd100c4f0800000000000000
+      internalID: -810645891152476108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Cuero_Grid_6
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 10
+        width: 132
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deefa600f0b61eea0800000000000000
+      internalID: -5845273129174499603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Cuero_Grid_7
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 10
+        width: 182
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec34d5c09834613e0800000000000000
+      internalID: -2083403521715256370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Cuero_Grid_8
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 188
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cffe0fbf6214130800000000000000
+      internalID: 3549160844865567853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Cuero_Grid_9
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 9
+        width: 146
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d74a17e346af8e0800000000000000
+      internalID: -1658903293375251136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Cuero_Grid_10
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 169
+        width: 46
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080cc1e635b6976c0800000000000000
+      internalID: -4145163975943995264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Cuero_Grid_11
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 10
+        width: 163
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3499bd7e46c2b40800000000000000
+      internalID: 5416815398804341691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Cuero_Grid_12
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 10
+        width: 128
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c376fd7efb5322e10800000000000000
+      internalID: 2171357068691203900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Cuero_Grid_13
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 11
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8285717c7e9c26b0800000000000000
+      internalID: -5319702802514738548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Cuero_Grid_14
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 15
+        width: 197
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef4bcc2ecddd9e40800000000000000
+      internalID: 5664927783886475242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Cuero_Grid_15
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 9
+        width: 51
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556f24eb7416d4bb0800000000000000
+      internalID: -4950193454647675307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Maton_Cuero_Grid_0: 3432810624575036098
+      Maton_Cuero_Grid_1: -3212344885980646065
+      Maton_Cuero_Grid_10: -4145163975943995264
+      Maton_Cuero_Grid_11: 5416815398804341691
+      Maton_Cuero_Grid_12: 2171357068691203900
+      Maton_Cuero_Grid_13: -5319702802514738548
+      Maton_Cuero_Grid_14: 5664927783886475242
+      Maton_Cuero_Grid_15: -4950193454647675307
+      Maton_Cuero_Grid_2: -2141008209788161481
+      Maton_Cuero_Grid_3: -9207228271211456429
+      Maton_Cuero_Grid_4: 1777362151346774218
+      Maton_Cuero_Grid_5: -810645891152476108
+      Maton_Cuero_Grid_6: -5845273129174499603
+      Maton_Cuero_Grid_7: -2083403521715256370
+      Maton_Cuero_Grid_8: 3549160844865567853
+      Maton_Cuero_Grid_9: -1658903293375251136
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

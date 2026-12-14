@@ -44,6 +44,51 @@ public class SolidSprite : MonoBehaviour
         return 0;
     }
 
+    public static Texture2D CargarTexturaNPCPixelArt(string nombreObj)
+    {
+        string clave = null;
+        if (nombreObj.Contains("Cuervo")) clave = "Cuervo";
+        else if (nombreObj.Contains("Valeria")) clave = "Valeria";
+        else if (nombreObj.Contains("Kael")) clave = "DrKael";
+        else if (nombreObj.Contains("Salazar") || nombreObj.Contains("Vibora")) clave = "Salazar";
+        else if (nombreObj.Contains("Elena") || nombreObj.Contains("Vega")) clave = "ElenaVega";
+        else if (nombreObj.Contains("Krov")) clave = "Krov";
+
+        if (string.IsNullOrEmpty(clave))
+            return null;
+
+        Texture2D resTex = Resources.Load<Texture2D>("NPCSprites/" + clave);
+        if (resTex != null)
+        {
+            resTex.filterMode = FilterMode.Point;
+            resTex.wrapMode = TextureWrapMode.Clamp;
+            return resTex;
+        }
+
+        string rutaStream = System.IO.Path.Combine(Application.streamingAssetsPath, "NPCSprites/" + clave + ".png");
+        if (System.IO.File.Exists(rutaStream))
+        {
+            byte[] bytes = System.IO.File.ReadAllBytes(rutaStream);
+            Texture2D tex = new Texture2D(2, 2, TextureFormat.RGBA32, false);
+            if (tex.LoadImage(bytes))
+            {
+                tex.filterMode = FilterMode.Point;
+                tex.wrapMode = TextureWrapMode.Clamp;
+                tex.hideFlags = HideFlags.DontUnloadUnusedAsset;
+                return tex;
+            }
+        }
+        return null;
+    }
+
+    public static float ObtenerAlturaMundoNPC(string nombreObj)
+    {
+        if (nombreObj.Contains("Krov")) return 1.98f;
+        if (nombreObj.Contains("Salazar") || nombreObj.Contains("Vibora")) return 1.90f;
+        if (nombreObj.Contains("Valeria") || nombreObj.Contains("Elena") || nombreObj.Contains("Vega")) return 1.80f;
+        return 1.86f;
+    }
+
     private Sprite IntentarCargarSpriteExterno(string nombre)
     {
         if (spritePersonalizado != null)
@@ -76,6 +121,26 @@ public class SolidSprite : MonoBehaviour
         renderer.sortingOrder = ordenCapa != 0 ? ordenCapa : DeterminarOrdenPorDefecto();
 
         string n = gameObject.name;
+
+        // Si es Artur o un enemigo del mundo, usar su sprite 2D real de cuerpo completo (gabardina, cabello, barba y caminata)
+        bool esArtur = (n == "Artur");
+        bool esEnemigoMundo = circular && (n.StartsWith("Guardia") || n.StartsWith("Maton") || n.StartsWith("Seguridad") || n.StartsWith("Perseguidor") || n.StartsWith("Defensivo") || n.StartsWith("Jefe") || n.StartsWith("Encapuchado") || n.StartsWith("Trajeado") || n.StartsWith("Escolta"));
+        if (esArtur || esEnemigoMundo)
+        {
+            WorldCharacterVisual visualReal = GetComponent<WorldCharacterVisual>();
+            if (visualReal == null)
+                visualReal = gameObject.AddComponent<WorldCharacterVisual>();
+
+            bool esAgilVibora = n.Contains("Salazar") || n.Contains("Vibora") || n.StartsWith("Encapuchado");
+            bool esPesado = !esAgilVibora && (n.Contains("Elite") || n.Contains("Seguridad") || n.Contains("Defensivo") || n.Contains("Trajeado") || n.Contains("Jefe"));
+            WorldCharacterVisual.TipoVisualMundo tipoVis = esArtur
+                ? WorldCharacterVisual.TipoVisualMundo.Artur
+                : (esPesado ? WorldCharacterVisual.TipoVisualMundo.EnemigoPesado : WorldCharacterVisual.TipoVisualMundo.EnemigoLigero);
+
+            visualReal.Configurar(tipoVis, esArtur ? 12 : 11);
+            return;
+        }
+
         Sprite externo = IntentarCargarSpriteExterno(n);
         if (externo != null)
         {
@@ -88,10 +153,24 @@ public class SolidSprite : MonoBehaviour
         }
         else
         {
-            Texture2D texture = GenerarTexturaPixelArt(n);
-            renderer.sprite = Sprite.Create(texture, new Rect(0, 0, texture.width, texture.height), new Vector2(.5f, .5f), (float)texture.width);
-            renderer.color = Color.white;
-            transform.localScale = new Vector3(tamaño.x, tamaño.y, 1f);
+            bool esNPC = circular && n.StartsWith("NPC_");
+            Texture2D npcTex = esNPC ? CargarTexturaNPCPixelArt(n) : null;
+            if (npcTex != null)
+            {
+                float alturaMundo = ObtenerAlturaMundoNPC(n);
+                float ppuNpc = npcTex.height / Mathf.Max(0.5f, alturaMundo);
+                renderer.sprite = Sprite.Create(npcTex, new Rect(0, 0, npcTex.width, npcTex.height), new Vector2(0.5f, 0.08f), ppuNpc);
+                renderer.color = Color.white;
+                transform.localScale = Vector3.one;
+            }
+            else
+            {
+                Texture2D texture = GenerarTexturaPixelArt(n);
+                float ppu = esNPC ? 42f : (float)texture.width;
+                renderer.sprite = Sprite.Create(texture, new Rect(0, 0, texture.width, texture.height), new Vector2(.5f, esNPC ? 0.14f : .5f), ppu);
+                renderer.color = Color.white;
+                transform.localScale = esNPC ? Vector3.one : new Vector3(tamaño.x, tamaño.y, 1f);
+            }
         }
 
         // El sprite mide 1x1 y el objeto se escala a "tamaño": un collider sólido debe medir 1x1 local
@@ -112,6 +191,8 @@ public class SolidSprite : MonoBehaviour
         tex.wrapMode = TextureWrapMode.Clamp;
 
         bool esPersonaje = circular && (n == "Artur" || n.StartsWith("Guardia") || n.StartsWith("Maton") || n.StartsWith("Seguridad") || n.StartsWith("NPC_"));
+        bool esBotiquin = n.StartsWith("Botiquin");
+        bool esMunicion = n.StartsWith("Municion");
         bool esPista = n.StartsWith("Pista") || n.StartsWith("Documento") || n.StartsWith("Evidencia");
         bool esPuerta = n.StartsWith("Puerta");
         bool esMuro = n.StartsWith("Muro") || n.StartsWith("Fachada") || n.StartsWith("Columna");
@@ -124,7 +205,20 @@ public class SolidSprite : MonoBehaviour
 
         if (esPersonaje)
         {
-            PintarPersonajeTopDown(tex, res, n);
+            Texture2D texNpc = new Texture2D(64, 64, TextureFormat.RGBA32, false);
+            texNpc.filterMode = FilterMode.Point;
+            texNpc.wrapMode = TextureWrapMode.Clamp;
+            PintarPersonajeTopDown(texNpc, 64, n);
+            texNpc.Apply();
+            return texNpc;
+        }
+        else if (esBotiquin)
+        {
+            PintarBotiquinMedico(tex, res);
+        }
+        else if (esMunicion)
+        {
+            PintarCajaMunicion9mm(tex, res);
         }
         else if (esPista)
         {
@@ -175,20 +269,141 @@ public class SolidSprite : MonoBehaviour
         return tex;
     }
 
-    // Personaje top-down con gabardina/hombros, cabeza, cabello y sombra proyectada
+    // Personaje NPC 2D de cuerpo entero (64x64) con proporciones estilizadas, brazos, chaqueta/gabardina/bata,
+    // piernas separadas, botas, cuello y detalles únicos (gorro de El Cuervo, bob de Valeria, lentes/bata de Kael, placa de Elena).
     private void PintarPersonajeTopDown(Texture2D tex, int res, string n)
     {
-        Color sombra = new Color(0f, 0f, 0f, 0.42f);
-        Color abrigo = color;
-        Color abrigoOscuro = MultiplicarColor(color, 0.65f);
-        Color abrigoClaro = MultiplicarColor(color, 1.22f);
-        Color piel = new Color(0.92f, 0.76f, 0.62f, 1f);
-        Color pelo = n == "Artur" ? new Color(0.16f, 0.12f, 0.10f, 1f)
-                   : n.Contains("Valeria") ? new Color(0.38f, 0.08f, 0.18f, 1f)
-                   : n.Contains("Cuervo") ? new Color(0.22f, 0.20f, 0.18f, 1f)
-                   : new Color(0.12f, 0.12f, 0.14f, 1f);
+        bool esValeria = n.Contains("Valeria");
+        bool esKael = n.Contains("Kael");
+        bool esElena = n.Contains("Elena") || n.Contains("Vega");
+        bool esCuervo = n.Contains("Cuervo");
 
-        Vector2 centro = new Vector2(res * 0.5f, res * 0.5f);
+        Color sombra = new Color(0f, 0f, 0f, 0.45f);
+        Color contorno = new Color(0.05f, 0.05f, 0.07f, 1f);
+        Color ropa = esKael ? new Color(0.84f, 0.89f, 0.92f, 1f)
+            : (esValeria ? new Color(0.58f, 0.12f, 0.24f, 1f)
+            : (esElena ? new Color(0.14f, 0.24f, 0.42f, 1f)
+            : new Color(0.36f, 0.26f, 0.18f, 1f)));
+        Color ropaSombra = MultiplicarColor(ropa, 0.62f);
+        Color camisa = esValeria ? new Color(0.10f, 0.09f, 0.12f, 1f)
+            : (esElena ? new Color(0.55f, 0.66f, 0.78f, 1f)
+            : (esKael ? new Color(0.12f, 0.14f, 0.18f, 1f)
+            : new Color(0.16f, 0.18f, 0.22f, 1f)));
+        Color pantalon = esValeria ? new Color(0.10f, 0.09f, 0.12f, 1f) : new Color(0.13f, 0.15f, 0.20f, 1f);
+        Color piel = esKael ? new Color(0.84f, 0.77f, 0.72f, 1f) : new Color(0.86f, 0.70f, 0.56f, 1f);
+        Color pielSombra = MultiplicarColor(piel, 0.76f);
+        Color pelo = esKael ? new Color(0.28f, 0.31f, 0.36f, 1f)
+            : (esElena ? new Color(0.24f, 0.14f, 0.11f, 1f)
+            : new Color(0.14f, 0.11f, 0.11f, 1f));
+
+        int cx = res / 2;
+        for (int y = 0; y < res; y++)
+        {
+            for (int x = 0; x < res; x++)
+            {
+                tex.SetPixel(x, y, Color.clear);
+
+                // Sombra ovalada en el suelo
+                float sx = (x - cx) / 14f;
+                float sy = (y - 6f) / 3.8f;
+                if (sx * sx + sy * sy <= 1f)
+                    tex.SetPixel(x, y, sombra);
+
+                // Piernas separadas y botas (y = 6..23)
+                bool piernaIzq = (x >= cx - 7 && x <= cx - 2);
+                bool piernaDer = (x >= cx + 2 && x <= cx + 7);
+                if (y >= 6 && y <= 23 && (piernaIzq || piernaDer))
+                {
+                    bool bota = y <= 10;
+                    bool bordeP = (x == cx - 7 || x == cx - 2 || x == cx + 2 || x == cx + 7 || y == 6);
+                    tex.SetPixel(x, y, bordeP ? contorno : (bota ? new Color(0.08f, 0.08f, 0.10f, 1f) : pantalon));
+                }
+
+                // Gabardina / bata / abrigo (y = 18..43) + brazos separados a los lados
+                int yAbrigoMin = (esValeria || esKael || esElena || esCuervo) ? 18 : 22;
+                int semiAnchoTorso = (y >= 36) ? 10 : 8;
+                bool enTorso = (y >= yAbrigoMin && y <= 43 && Mathf.Abs(x - cx) <= semiAnchoTorso);
+                bool brazoIzq = (y >= 24 && y <= 41 && x >= cx - 12 && x <= cx - 8);
+                bool brazoDer = (y >= 24 && y <= 41 && x >= cx + 8 && x <= cx + 12);
+
+                if (enTorso)
+                {
+                    bool bordeT = Mathf.Abs(x - cx) == semiAnchoTorso || y == yAbrigoMin || y == 43;
+                    if (bordeT)
+                    {
+                        tex.SetPixel(x, y, contorno);
+                    }
+                    else if (Mathf.Abs(x - cx) <= 2 && y >= 24)
+                    {
+                        tex.SetPixel(x, y, (y == 24 || y == 25) ? new Color(0.55f, 0.45f, 0.25f, 1f) : camisa); // Camisa + cinturón
+                    }
+                    else if (Mathf.Abs(x - cx) == 3 && y >= 32 && y <= 42)
+                    {
+                        tex.SetPixel(x, y, ropaSombra); // Solapa del abrigo
+                    }
+                    else
+                    {
+                        Color ct = ropa;
+                        if (esKael && ((x >= cx + 4 && x <= cx + 6 && y >= 22 && y <= 26) || (x == cx - 5 && y == 28)))
+                            ct = new Color(0.68f, 0.10f, 0.12f, 1f); // Sangre en bata
+                        if (esElena && x >= cx + 4 && x <= cx + 6 && y >= 35 && y <= 38)
+                            ct = new Color(0.95f, 0.78f, 0.22f, 1f); // Placa dorada
+                        tex.SetPixel(x, y, ct);
+                    }
+                }
+                else if (brazoIzq || brazoDer)
+                {
+                    bool mano = y <= 27;
+                    bool bordeB = (x == cx - 12 || x == cx + 12 || y == 24 || y == 41);
+                    tex.SetPixel(x, y, bordeB ? contorno : (mano ? piel : ropaSombra));
+                }
+
+                // Cuello (y = 43..46)
+                if (y >= 43 && y <= 46 && Mathf.Abs(x - cx) <= 2)
+                    tex.SetPixel(x, y, pielSombra);
+
+                // Cabeza ovalada (y = 45..59)
+                float hx = (x - cx) / 6.8f;
+                float hy = (y - 51.5f) / 7.2f;
+                float dh = hx * hx + hy * hy;
+                if (dh <= 1f)
+                {
+                    if (dh >= 0.80f)
+                    {
+                        tex.SetPixel(x, y, contorno);
+                    }
+                    else if (y >= 54 || (esValeria && y >= 47 && Mathf.Abs(x - cx) >= 4))
+                    {
+                        // Gorro de lana para El Cuervo, cabello para el resto
+                        tex.SetPixel(x, y, esCuervo ? new Color(0.15f, 0.16f, 0.19f, 1f) : pelo);
+                    }
+                    else
+                    {
+                        Color cf = piel;
+                        if (y == 51 && (x == cx - 2 || x == cx + 2))
+                            cf = esKael ? new Color(0.45f, 0.94f, 1f, 1f) : contorno; // Ojos / gafas
+                        else if (esCuervo && y <= 48 && Mathf.Abs(x - cx) <= 4)
+                            cf = pielSombra; // Barba de El Cuervo
+                        else if (y == 48 && Mathf.Abs(x - cx) <= 1)
+                            cf = esValeria ? new Color(0.65f, 0.12f, 0.18f, 1f) : pielSombra; // Boca
+                        tex.SetPixel(x, y, cf);
+                    }
+                }
+            }
+        }
+    }
+
+    // Maletín de Botiquín Médico 2D con asa superior, cierres metálicos y cruz roja/blanca central
+    public static void PintarBotiquinMedico(Texture2D tex, int res)
+    {
+        Color blancoMaletin = new Color(0.93f, 0.95f, 0.96f, 1f);
+        Color sombraMaletin = new Color(0.70f, 0.75f, 0.80f, 1f);
+        Color bordeMetal = new Color(0.18f, 0.22f, 0.26f, 1f);
+        Color cruzRoja = new Color(0.90f, 0.14f, 0.18f, 1f);
+        Color brocheVerde = new Color(0.20f, 0.85f, 0.45f, 1f);
+
+        int cx = res / 2;
+        int cy = res / 2 - 2;
 
         for (int y = 0; y < res; y++)
         {
@@ -196,45 +411,82 @@ public class SolidSprite : MonoBehaviour
             {
                 tex.SetPixel(x, y, Color.clear);
 
-                // Sombra bajo los pies
-                float distSombra = Vector2.Distance(new Vector2(x, y), centro + new Vector2(2f, -3f));
-                if (distSombra < 19f)
-                    tex.SetPixel(x, y, sombra);
-
-                // Cuerpo / Hombros (elipse ancha)
-                float dx = (x - centro.x) / 17.5f;
-                float dy = (y - (centro.y - 1.5f)) / 13.5f;
-                float distCuerpo = dx * dx + dy * dy;
-                if (distCuerpo <= 1f)
+                // Asa superior del maletín (y = 35..41, x = 16..31)
+                if (y >= 35 && y <= 41 && x >= 16 && x <= 31)
                 {
-                    if (distCuerpo > 0.80f)
-                        tex.SetPixel(x, y, abrigoOscuro);
-                    else if (Mathf.Abs(x - centro.x) < 3f && y < centro.y)
-                        tex.SetPixel(x, y, abrigoOscuro); // Solapa de la gabardina
-                    else if (y > centro.y + 2f)
-                        tex.SetPixel(x, y, abrigoClaro);
-                    else
-                        tex.SetPixel(x, y, abrigo);
+                    bool huecoAsa = (y >= 35 && y <= 38 && x >= 19 && x <= 28);
+                    if (!huecoAsa)
+                        tex.SetPixel(x, y, bordeMetal);
                 }
 
-                // Manos / Puños al frente
-                float manoIzq = Vector2.Distance(new Vector2(x, y), centro + new Vector2(-11f, 9f));
-                float manoDer = Vector2.Distance(new Vector2(x, y), centro + new Vector2(11f, 9f));
-                if (manoIzq < 3.6f || manoDer < 3.6f)
+                // Cuerpo rectangular del botiquín (x = 6..41, y = 8..35)
+                if (x >= 6 && x <= 41 && y >= 8 && y <= 35)
                 {
-                    tex.SetPixel(x, y, (manoIzq > 2.6f && manoDer > 2.6f) ? abrigoOscuro : piel);
+                    bool borde = (x <= 8 || x >= 39 || y <= 10 || y >= 33);
+                    if (borde)
+                    {
+                        tex.SetPixel(x, y, bordeMetal);
+                        continue;
+                    }
+
+                    tex.SetPixel(x, y, y < 14 ? sombraMaletin : blancoMaletin);
+
+                    // Broches superiores
+                    if (y >= 31 && y <= 33 && ((x >= 12 && x <= 15) || (x >= 32 && x <= 35)))
+                        tex.SetPixel(x, y, brocheVerde);
+
+                    // Cruz médica roja nítida en el centro
+                    bool brazoVert = Mathf.Abs(x - cx) <= 3 && Mathf.Abs(y - cy) <= 8;
+                    bool brazoHoriz = Mathf.Abs(x - cx) <= 8 && Mathf.Abs(y - cy) <= 3;
+                    if (brazoVert || brazoHoriz)
+                        tex.SetPixel(x, y, cruzRoja);
+                }
+            }
+        }
+    }
+
+    // Caja táctica abierta con 3 balas doradas 9mm visibles (punta de cobre + casquillo de latón brillante)
+    public static void PintarCajaMunicion9mm(Texture2D tex, int res)
+    {
+        Color cajaMilitar = new Color(0.16f, 0.20f, 0.15f, 1f);
+        Color bordeCaja = new Color(0.08f, 0.10f, 0.08f, 1f);
+        Color latonCasquillo = new Color(0.96f, 0.78f, 0.22f, 1f);
+        Color latonSombra = new Color(0.72f, 0.54f, 0.12f, 1f);
+        Color puntaCobre = new Color(0.88f, 0.45f, 0.20f, 1f);
+
+        for (int y = 0; y < res; y++)
+        {
+            for (int x = 0; x < res; x++)
+            {
+                tex.SetPixel(x, y, Color.clear);
+
+                // Base de la caja táctica (x = 5..42, y = 6..26)
+                if (x >= 5 && x <= 42 && y >= 6 && y <= 26)
+                {
+                    bool borde = (x <= 7 || x >= 40 || y <= 8 || y >= 24);
+                    tex.SetPixel(x, y, borde ? bordeCaja : cajaMilitar);
                 }
 
-                // Cabeza central
-                float distCabeza = Vector2.Distance(new Vector2(x, y), centro + new Vector2(0f, 2f));
-                if (distCabeza < 8.5f)
+                // 3 Balas 9mm verticales sobresaliendo (centros en x = 14, 24, 34)
+                int[] centrosBalas = { 14, 24, 34 };
+                for (int b = 0; b < 3; b++)
                 {
-                    if (distCabeza > 7.2f)
-                        tex.SetPixel(x, y, abrigoOscuro);
-                    else if (y < centro.y + 4.5f)
-                        tex.SetPixel(x, y, pelo); // Cabello / Gorra vista desde arriba
-                    else
-                        tex.SetPixel(x, y, piel); // Rostro mirando al frente
+                    int bx = centrosBalas[b];
+                    // Culote y casquillo de latón (y = 11..29)
+                    if (y >= 11 && y <= 29 && Mathf.Abs(x - bx) <= 3)
+                    {
+                        if (y == 12)
+                            tex.SetPixel(x, y, bordeCaja); // Ranura del culote
+                        else
+                            tex.SetPixel(x, y, (x > bx) ? latonSombra : latonCasquillo);
+                    }
+                    // Ojiva / Punta redondeada de cobre (y = 30..39)
+                    else if (y >= 30 && y <= 39)
+                    {
+                        float anchoPunta = Mathf.Lerp(3.2f, 0.6f, (y - 30f) / 9f);
+                        if (Mathf.Abs(x - bx) <= anchoPunta)
+                            tex.SetPixel(x, y, puntaCobre);
+                    }
                 }
             }
         }

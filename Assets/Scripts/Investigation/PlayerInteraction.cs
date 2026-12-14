@@ -13,8 +13,8 @@ public class PlayerInteraction : MonoBehaviour
 
     private void Update()
     {
-        // Si el diario o un diálogo están abiertos, no interactuar con el entorno
-        if (DialogueUI.EstaEnDialogo)
+        // Si el diario, un teclado numérico o un diálogo están abiertos, no interactuar con el entorno
+        if (DialogueUI.EstaEnDialogo || KeypadUI.EstaAbierto || StartMenuUI.EstaEnMenuInicio || TekkenFightManager.EstaEnPelea || MilaMemoryCutsceneUI.EstaEnRecuerdo)
         {
             if (prompt != null)
                 prompt.Mostrar(false);

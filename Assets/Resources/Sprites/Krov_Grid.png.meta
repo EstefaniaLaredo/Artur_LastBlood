@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: 13dbe06f933ad184b8e3826e6637ac1c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8904601764311805485
+    second: Krov_Grid_0
+  - first:
+      213: -8490564843974307359
+    second: Krov_Grid_1
+  - first:
+      213: -3919223251533102524
+    second: Krov_Grid_2
+  - first:
+      213: -7694734859299379755
+    second: Krov_Grid_3
+  - first:
+      213: 76077710847833625
+    second: Krov_Grid_4
+  - first:
+      213: -3883532856081056063
+    second: Krov_Grid_5
+  - first:
+      213: -4365360865407568465
+    second: Krov_Grid_6
+  - first:
+      213: -5628428291942693795
+    second: Krov_Grid_7
+  - first:
+      213: -2985224007090095489
+    second: Krov_Grid_8
+  - first:
+      213: -3526960525971973768
+    second: Krov_Grid_9
+  - first:
+      213: 9028789915780685620
+    second: Krov_Grid_10
+  - first:
+      213: 8035989619428156647
+    second: Krov_Grid_11
+  - first:
+      213: -6192999627499477118
+    second: Krov_Grid_12
+  - first:
+      213: 6563894026136123344
+    second: Krov_Grid_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Krov_Grid_0
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 265
+        width: 110
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1d0ebbfdf7c6480800000000000000
+      internalID: -8904601764311805485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krov_Grid_1
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 265
+        width: 84
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1dd7462447b2a80800000000000000
+      internalID: -8490564843974307359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krov_Grid_2
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 265
+        width: 120
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4420be8b73f1c99c0800000000000000
+      internalID: -3919223251533102524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krov_Grid_3
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 265
+        width: 80
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d525a6f96fc63590800000000000000
+      internalID: -7694734859299379755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krov_Grid_4
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 265
+        width: 123
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916f86266484e0100800000000000000
+      internalID: 76077710847833625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krov_Grid_5
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 265
+        width: 99
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cefab7717bea1ac0800000000000000
+      internalID: -3883532856081056063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krov_Grid_6
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 9
+        width: 132
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa57dfceb6f1b63c0800000000000000
+      internalID: -4365360865407568465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krov_Grid_7
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 9
+        width: 177
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d544ff60a4ec3e1b0800000000000000
+      internalID: -5628428291942693795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krov_Grid_8
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 9
+        width: 154
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a3d6af49a5296d0800000000000000
+      internalID: -2985224007090095489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krov_Grid_9
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 166
+        width: 39
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8799d989618bd0fc0800000000000000
+      internalID: -3526960525971973768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krov_Grid_10
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 9
+        width: 159
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f9cb18794bc4d70800000000000000
+      internalID: 9028789915780685620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krov_Grid_11
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 9
+        width: 132
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4edbc7bf1958f60800000000000000
+      internalID: 8035989619428156647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krov_Grid_12
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 11
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28764c496ab0e0aa0800000000000000
+      internalID: -6192999627499477118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Krov_Grid_13
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 9
+        width: 195
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7f62bf6d2a71b50800000000000000
+      internalID: 6563894026136123344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Krov_Grid_0: -8904601764311805485
+      Krov_Grid_1: -8490564843974307359
+      Krov_Grid_10: 9028789915780685620
+      Krov_Grid_11: 8035989619428156647
+      Krov_Grid_12: -6192999627499477118
+      Krov_Grid_13: 6563894026136123344
+      Krov_Grid_2: -3919223251533102524
+      Krov_Grid_3: -7694734859299379755
+      Krov_Grid_4: 76077710847833625
+      Krov_Grid_5: -3883532856081056063
+      Krov_Grid_6: -4365360865407568465
+      Krov_Grid_7: -5628428291942693795
+      Krov_Grid_8: -2985224007090095489
+      Krov_Grid_9: -3526960525971973768
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

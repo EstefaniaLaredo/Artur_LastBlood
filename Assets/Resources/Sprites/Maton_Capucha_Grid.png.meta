@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: 8cd464deb6b479d4081b4bc0b7619688
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3826672899499384735
+    second: Maton_Capucha_Grid_0
+  - first:
+      213: 2239439506971606166
+    second: Maton_Capucha_Grid_1
+  - first:
+      213: 3918949120785479912
+    second: Maton_Capucha_Grid_2
+  - first:
+      213: 1310270056905944906
+    second: Maton_Capucha_Grid_3
+  - first:
+      213: -2544909585320026540
+    second: Maton_Capucha_Grid_4
+  - first:
+      213: 7292129206620414645
+    second: Maton_Capucha_Grid_5
+  - first:
+      213: -4700498053684902923
+    second: Maton_Capucha_Grid_6
+  - first:
+      213: 7064651111173305124
+    second: Maton_Capucha_Grid_7
+  - first:
+      213: 8884678341903061832
+    second: Maton_Capucha_Grid_8
+  - first:
+      213: 3257820069964546129
+    second: Maton_Capucha_Grid_9
+  - first:
+      213: 8631726352551630844
+    second: Maton_Capucha_Grid_10
+  - first:
+      213: 3457702186043384425
+    second: Maton_Capucha_Grid_11
+  - first:
+      213: 1348101759865356976
+    second: Maton_Capucha_Grid_12
+  - first:
+      213: 4084589658102844410
+    second: Maton_Capucha_Grid_13
+  - first:
+      213: 7691460257914282253
+    second: Maton_Capucha_Grid_14
+  - first:
+      213: -6561215370360528390
+    second: Maton_Capucha_Grid_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Maton_Capucha_Grid_0
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 265
+        width: 96
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160a9b1c54de4eac0800000000000000
+      internalID: -3826672899499384735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Capucha_Grid_1
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 265
+        width: 79
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69cb405dd56141f10800000000000000
+      internalID: 2239439506971606166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Capucha_Grid_2
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 266
+        width: 117
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e87f3d3677e26630800000000000000
+      internalID: 3918949120785479912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Capucha_Grid_3
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 265
+        width: 67
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fa5b5bca30f2210800000000000000
+      internalID: 1310270056905944906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Capucha_Grid_4
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 265
+        width: 121
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e5385373aaeacd0800000000000000
+      internalID: -2544909585320026540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Capucha_Grid_5
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 265
+        width: 98
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b26cd8c0e8d23560800000000000000
+      internalID: 7292129206620414645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Capucha_Grid_6
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 9
+        width: 132
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f342baace974ceb0800000000000000
+      internalID: -4700498053684902923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Capucha_Grid_7
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 10
+        width: 182
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423bd8761ceaa0260800000000000000
+      internalID: 7064651111173305124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Capucha_Grid_8
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 187
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8431db001e7bc4b70800000000000000
+      internalID: 8884678341903061832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Capucha_Grid_9
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 10
+        width: 148
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150006cc71a163d20800000000000000
+      internalID: 3257820069964546129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Capucha_Grid_10
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 169
+        width: 44
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7d732826d0ac770800000000000000
+      internalID: 8631726352551630844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Capucha_Grid_11
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 10
+        width: 163
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962253a81d93cff20800000000000000
+      internalID: 3457702186043384425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Capucha_Grid_12
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 9
+        width: 128
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b28ad5786b65b210800000000000000
+      internalID: 1348101759865356976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Capucha_Grid_13
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 10
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb447827a06fa830800000000000000
+      internalID: 4084589658102844410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Capucha_Grid_14
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 16
+        width: 198
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01e30d7a5e8dba60800000000000000
+      internalID: 7691460257914282253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maton_Capucha_Grid_15
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 9
+        width: 52
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1e3da2261e1f4a0800000000000000
+      internalID: -6561215370360528390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Maton_Capucha_Grid_0: -3826672899499384735
+      Maton_Capucha_Grid_1: 2239439506971606166
+      Maton_Capucha_Grid_10: 8631726352551630844
+      Maton_Capucha_Grid_11: 3457702186043384425
+      Maton_Capucha_Grid_12: 1348101759865356976
+      Maton_Capucha_Grid_13: 4084589658102844410
+      Maton_Capucha_Grid_14: 7691460257914282253
+      Maton_Capucha_Grid_15: -6561215370360528390
+      Maton_Capucha_Grid_2: 3918949120785479912
+      Maton_Capucha_Grid_3: 1310270056905944906
+      Maton_Capucha_Grid_4: -2544909585320026540
+      Maton_Capucha_Grid_5: 7292129206620414645
+      Maton_Capucha_Grid_6: -4700498053684902923
+      Maton_Capucha_Grid_7: 7064651111173305124
+      Maton_Capucha_Grid_8: 8884678341903061832
+      Maton_Capucha_Grid_9: 3257820069964546129
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

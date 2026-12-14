@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: 952a0ee46e3377541ac2bc4d5bccb2fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -12091474050790006
+    second: Calle_Artur_Grid_0
+  - first:
+      213: 3099229644065484433
+    second: Calle_Artur_Grid_1
+  - first:
+      213: -5861853159181920135
+    second: Calle_Artur_Grid_2
+  - first:
+      213: 3844835621369535468
+    second: Calle_Artur_Grid_3
+  - first:
+      213: 3552321367776059542
+    second: Calle_Artur_Grid_4
+  - first:
+      213: -1725635357209656773
+    second: Calle_Artur_Grid_5
+  - first:
+      213: -3679806107144028281
+    second: Calle_Artur_Grid_6
+  - first:
+      213: 2313203509909408107
+    second: Calle_Artur_Grid_7
+  - first:
+      213: -8372840539035969526
+    second: Calle_Artur_Grid_8
+  - first:
+      213: 3512918692048457666
+    second: Calle_Artur_Grid_9
+  - first:
+      213: -5433277852700538756
+    second: Calle_Artur_Grid_10
+  - first:
+      213: 5360858983339212102
+    second: Calle_Artur_Grid_11
+  - first:
+      213: 70701859567038248
+    second: Calle_Artur_Grid_12
+  - first:
+      213: 4812459065250708913
+    second: Calle_Artur_Grid_13
+  - first:
+      213: -6346282531043164560
+    second: Calle_Artur_Grid_14
+  - first:
+      213: -3045548521063999269
+    second: Calle_Artur_Grid_15
+  - first:
+      213: 4254182756763976270
+    second: Calle_Artur_Grid_16
+  - first:
+      213: -9030187496125434748
+    second: Calle_Artur_Grid_17
+  - first:
+      213: 8816248385530922212
+    second: Calle_Artur_Grid_18
+  - first:
+      213: 13063004224423479
+    second: Calle_Artur_Grid_19
+  - first:
+      213: -4284063092340287731
+    second: Calle_Artur_Grid_20
+  - first:
+      213: -5060877232503621467
+    second: Calle_Artur_Grid_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_0
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 163
+        width: 87
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d44605eda05dff0800000000000000
+      internalID: -12091474050790006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_1
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 163
+        width: 75
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e22ebd0fca20b20800000000000000
+      internalID: 3099229644065484433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_2
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 163
+        width: 68
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 978d571fb9386aea0800000000000000
+      internalID: -5861853159181920135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_3
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 163
+        width: 82
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebdf7770a99b5530800000000000000
+      internalID: 3844835621369535468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_4
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 163
+        width: 106
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690625686716c4130800000000000000
+      internalID: 3552321367776059542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_5
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 163
+        width: 94
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b320aa119cf4d08e0800000000000000
+      internalID: -1725635357209656773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_6
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 163
+        width: 102
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ffd5d87d3beecc0800000000000000
+      internalID: -3679806107144028281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_7
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 163
+        width: 58
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69465d16562a1020800000000000000
+      internalID: 2313203509909408107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_8
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 163
+        width: 61
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0855c514e1bdcb80800000000000000
+      internalID: -8372840539035969526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_9
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 163
+        width: 115
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cfc06c20f460c030800000000000000
+      internalID: 3512918692048457666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_10
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 163
+        width: 101
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7889c7649e1994b0800000000000000
+      internalID: -5433277852700538756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_11
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 163
+        width: 64
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d35e0a7d8956a40800000000000000
+      internalID: 5360858983339212102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_12
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 3
+        width: 119
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fe37877fe2bf000800000000000000
+      internalID: 70701859567038248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_13
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 3
+        width: 123
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd7068b50a49c240800000000000000
+      internalID: 4812459065250708913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_14
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 3
+        width: 118
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07eb7ec79a97de7a0800000000000000
+      internalID: -6346282531043164560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_15
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 3
+        width: 100
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd893cf81c90cb5d0800000000000000
+      internalID: -3045548521063999269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_16
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 3
+        width: 115
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42428a7da4e90b30800000000000000
+      internalID: 4254182756763976270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_17
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 3
+        width: 94
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484f446f0545ea280800000000000000
+      internalID: -9030187496125434748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_18
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 3
+        width: 79
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e48e27323b995a70800000000000000
+      internalID: 8816248385530922212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_19
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 3
+        width: 75
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7360f7eabb86e2000800000000000000
+      internalID: 13063004224423479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_20
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 3
+        width: 82
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0712b1c053fb84c0800000000000000
+      internalID: -4284063092340287731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Artur_Grid_21
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 3
+        width: 71
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a872c088f624c9b0800000000000000
+      internalID: -5060877232503621467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Calle_Artur_Grid_0: -12091474050790006
+      Calle_Artur_Grid_1: 3099229644065484433
+      Calle_Artur_Grid_10: -5433277852700538756
+      Calle_Artur_Grid_11: 5360858983339212102
+      Calle_Artur_Grid_12: 70701859567038248
+      Calle_Artur_Grid_13: 4812459065250708913
+      Calle_Artur_Grid_14: -6346282531043164560
+      Calle_Artur_Grid_15: -3045548521063999269
+      Calle_Artur_Grid_16: 4254182756763976270
+      Calle_Artur_Grid_17: -9030187496125434748
+      Calle_Artur_Grid_18: 8816248385530922212
+      Calle_Artur_Grid_19: 13063004224423479
+      Calle_Artur_Grid_2: -5861853159181920135
+      Calle_Artur_Grid_20: -4284063092340287731
+      Calle_Artur_Grid_21: -5060877232503621467
+      Calle_Artur_Grid_3: 3844835621369535468
+      Calle_Artur_Grid_4: 3552321367776059542
+      Calle_Artur_Grid_5: -1725635357209656773
+      Calle_Artur_Grid_6: -3679806107144028281
+      Calle_Artur_Grid_7: 2313203509909408107
+      Calle_Artur_Grid_8: -8372840539035969526
+      Calle_Artur_Grid_9: 3512918692048457666
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

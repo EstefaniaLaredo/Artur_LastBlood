@@ -26,6 +26,12 @@ public class LocationStateManager : MonoBehaviour
         estados[LocationID.Oficina] = LocationInvestigationState.InvestigadoParcialmente;
         estados[LocationID.Almacen] = LocationInvestigationState.NoInvestigado;
         estados[LocationID.ClubNocturno] = LocationInvestigationState.NoInvestigado;
+        estados[LocationID.BovedaMuelle] = LocationInvestigationState.NoInvestigado;
+        estados[LocationID.EstacionMetro] = LocationInvestigationState.NoInvestigado;
+        estados[LocationID.ClinicaForense] = LocationInvestigationState.NoInvestigado;
+        estados[LocationID.CasinoSangreReal] = LocationInvestigationState.NoInvestigado;
+        estados[LocationID.ComisariaDistritoRojo] = LocationInvestigationState.NoInvestigado;
+        estados[LocationID.MataderoFrigorifico] = LocationInvestigationState.NoInvestigado;
     }
 
     public void EstablecerEstado(LocationID lugar, LocationInvestigationState nuevoEstado)
@@ -55,6 +61,12 @@ public class LocationStateManager : MonoBehaviour
             case LocationID.Oficina: return "Oficina de Artur (Base)";
             case LocationID.Almacen: return "Almacén Industrial";
             case LocationID.ClubNocturno: return "Club Nocturno Vortex";
+            case LocationID.BovedaMuelle: return "Bóveda Clandestina del Muelle";
+            case LocationID.EstacionMetro: return "Estación de Metro Abandonada (Acto II)";
+            case LocationID.ClinicaForense: return "Clínica Forense Clandestina — Sector 19 (Acto II)";
+            case LocationID.CasinoSangreReal: return "Casino & Hotel Sangre Real (Acto II)";
+            case LocationID.ComisariaDistritoRojo: return "Comisaría del Distrito Rojo (Acto II)";
+            case LocationID.MataderoFrigorifico: return "El Matadero Frigorífico (Acto II)";
             default: return lugar.ToString();
         }
     }

@@ -27,11 +27,11 @@ public class EnemyHealthBar : MonoBehaviour
 
     private void LateUpdate()
     {
-        // Mantener la barra siempre horizontal encima de la cabeza aunque el enemigo rote
+        // Mantener la barra siempre horizontal encima de la cabeza del sprite de cuerpo completo
         if (transform.parent != null)
         {
             transform.rotation = Quaternion.identity;
-            transform.position = transform.parent.position + new Vector3(0f, 0.85f, 0f);
+            transform.position = transform.parent.position + new Vector3(0f, 1.52f, 0f);
         }
     }
 

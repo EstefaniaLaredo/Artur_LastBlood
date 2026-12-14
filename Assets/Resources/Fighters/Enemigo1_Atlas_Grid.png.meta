@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: c4f66f13926f88e409c0395e31186e92
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2130882435011154422
+    second: Enemigo1_Atlas_Grid_0
+  - first:
+      213: 1067203846940364637
+    second: Enemigo1_Atlas_Grid_1
+  - first:
+      213: -3862804346545615557
+    second: Enemigo1_Atlas_Grid_2
+  - first:
+      213: 3792750800464147967
+    second: Enemigo1_Atlas_Grid_3
+  - first:
+      213: 5434074256310654667
+    second: Enemigo1_Atlas_Grid_4
+  - first:
+      213: -6418332433602692844
+    second: Enemigo1_Atlas_Grid_5
+  - first:
+      213: 3325971990588094895
+    second: Enemigo1_Atlas_Grid_6
+  - first:
+      213: -5491675199408913027
+    second: Enemigo1_Atlas_Grid_7
+  - first:
+      213: 1708319484371520874
+    second: Enemigo1_Atlas_Grid_8
+  - first:
+      213: -6140843595494064794
+    second: Enemigo1_Atlas_Grid_9
+  - first:
+      213: 7148029514156347616
+    second: Enemigo1_Atlas_Grid_10
+  - first:
+      213: -4266096112393827518
+    second: Enemigo1_Atlas_Grid_11
+  - first:
+      213: 5121449645605415833
+    second: Enemigo1_Atlas_Grid_12
+  - first:
+      213: 8762572966700643933
+    second: Enemigo1_Atlas_Grid_13
+  - first:
+      213: -7248752290655072287
+    second: Enemigo1_Atlas_Grid_14
+  - first:
+      213: -7067916849164778611
+    second: Enemigo1_Atlas_Grid_15
+  - first:
+      213: 6974589641317990260
+    second: Enemigo1_Atlas_Grid_16
+  - first:
+      213: -2329259637308366173
+    second: Enemigo1_Atlas_Grid_17
+  - first:
+      213: -7032470903631065364
+    second: Enemigo1_Atlas_Grid_18
+  - first:
+      213: -3191370841139196236
+    second: Enemigo1_Atlas_Grid_19
+  - first:
+      213: -4387261348659563691
+    second: Enemigo1_Atlas_Grid_20
+  - first:
+      213: -8333234427912215301
+    second: Enemigo1_Atlas_Grid_21
+  - first:
+      213: 6178681092607494319
+    second: Enemigo1_Atlas_Grid_22
+  - first:
+      213: -4382351633952794952
+    second: Enemigo1_Atlas_Grid_23
+  - first:
+      213: 5073896240482686888
+    second: Enemigo1_Atlas_Grid_24
+  - first:
+      213: -5016751748926923002
+    second: Enemigo1_Atlas_Grid_25
+  - first:
+      213: 4415923878092606457
+    second: Enemigo1_Atlas_Grid_26
+  - first:
+      213: -8520123106290386785
+    second: Enemigo1_Atlas_Grid_27
+  - first:
+      213: -5265103721062327308
+    second: Enemigo1_Atlas_Grid_28
+  - first:
+      213: 1891705759132966582
+    second: Enemigo1_Atlas_Grid_29
+  - first:
+      213: -2463510659887500549
+    second: Enemigo1_Atlas_Grid_30
+  - first:
+      213: -1040835746062238141
+    second: Enemigo1_Atlas_Grid_31
+  - first:
+      213: 5158203665069636239
+    second: Enemigo1_Atlas_Grid_32
+  - first:
+      213: -461518736159776752
+    second: Enemigo1_Atlas_Grid_33
+  - first:
+      213: 1909521348123827270
+    second: Enemigo1_Atlas_Grid_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_0
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 962
+        width: 74
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f195f4e84a629d10800000000000000
+      internalID: 2130882435011154422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_1
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 962
+        width: 55
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f8fc79e387fce00800000000000000
+      internalID: 1067203846940364637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_2
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 962
+        width: 57
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d405fa9ef846ac0800000000000000
+      internalID: -3862804346545615557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_3
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 802
+        width: 77
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff57e3712ce82a430800000000000000
+      internalID: 3792750800464147967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_4
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 802
+        width: 70
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6dd72ceb5b96b40800000000000000
+      internalID: 5434074256310654667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_5
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 803
+        width: 56
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4193ebc48a08de6a0800000000000000
+      internalID: -6418332433602692844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_6
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 802
+        width: 70
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9f6e757e9382e20800000000000000
+      internalID: 3325971990588094895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_7
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 803
+        width: 63
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75c8659086a9c3b0800000000000000
+      internalID: -5491675199408913027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_8
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 642
+        width: 70
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6dc7dc158b25b710800000000000000
+      internalID: 1708319484371520874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_9
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 642
+        width: 56
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66df755194757caa0800000000000000
+      internalID: -6140843595494064794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_10
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 642
+        width: 58
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e01c43a8f6e23360800000000000000
+      internalID: 7148029514156347616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_11
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 643
+        width: 76
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b47134038cbc4c0800000000000000
+      internalID: -4266096112393827518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_12
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 568
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b6c5d615b031740800000000000000
+      internalID: 5121449645605415833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_13
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 482
+        width: 52
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56f1a6efa9ea9970800000000000000
+      internalID: 8762572966700643933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_14
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 482
+        width: 52
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef84ba7232476b90800000000000000
+      internalID: -7248752290655072287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_15
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 482
+        width: 65
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d830987b217b9ed90800000000000000
+      internalID: -7067916849164778611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_16
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 482
+        width: 91
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47fb0e86358bac060800000000000000
+      internalID: 6974589641317990260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_17
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 408
+        width: 72
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2649863beccafd0800000000000000
+      internalID: -2329259637308366173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_18
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 322
+        width: 45
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceeccc709f4a76e90800000000000000
+      internalID: -7032470903631065364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_19
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 322
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4becb5be029f5b3d0800000000000000
+      internalID: -3191370841139196236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_20
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 322
+        width: 52
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55378505c015d13c0800000000000000
+      internalID: -4387261348659563691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_21
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 322
+        width: 52
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4ac3e60776a5c80800000000000000
+      internalID: -8333234427912215301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_22
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 249
+        width: 70
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8ca49b7b51fb550800000000000000
+      internalID: 6178681092607494319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_23
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 162
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b614695862ce23c0800000000000000
+      internalID: -4382351633952794952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_24
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 162
+        width: 48
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a719218fb91a6640800000000000000
+      internalID: 5073896240482686888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_25
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 162
+        width: 46
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f14ee3ddae06ab0800000000000000
+      internalID: -5016751748926923002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_26
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 163
+        width: 66
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb00ecde53884d30800000000000000
+      internalID: 4415923878092606457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_27
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 2
+        width: 90
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98b6f62d2172c980800000000000000
+      internalID: -8520123106290386785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_28
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 9
+        width: 60
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb1e78bf089ee6b0800000000000000
+      internalID: -5265103721062327308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_29
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 2
+        width: 73
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be5ea08d50b04a10800000000000000
+      internalID: 1891705759132966582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_30
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 2
+        width: 56
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf274096b1adfcdd0800000000000000
+      internalID: -2463510659887500549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_31
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 9
+        width: 65
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e7e6e47653e81f0800000000000000
+      internalID: -1040835746062238141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_32
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 2
+        width: 91
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8af79f67ee959740800000000000000
+      internalID: 5158203665069636239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_33
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 2
+        width: 109
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010620a972b5899f0800000000000000
+      internalID: -461518736159776752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigo1_Atlas_Grid_34
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 2
+        width: 116
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c12fd8c8bff7a10800000000000000
+      internalID: 1909521348123827270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Enemigo1_Atlas_Grid_0: 2130882435011154422
+      Enemigo1_Atlas_Grid_1: 1067203846940364637
+      Enemigo1_Atlas_Grid_10: 7148029514156347616
+      Enemigo1_Atlas_Grid_11: -4266096112393827518
+      Enemigo1_Atlas_Grid_12: 5121449645605415833
+      Enemigo1_Atlas_Grid_13: 8762572966700643933
+      Enemigo1_Atlas_Grid_14: -7248752290655072287
+      Enemigo1_Atlas_Grid_15: -7067916849164778611
+      Enemigo1_Atlas_Grid_16: 6974589641317990260
+      Enemigo1_Atlas_Grid_17: -2329259637308366173
+      Enemigo1_Atlas_Grid_18: -7032470903631065364
+      Enemigo1_Atlas_Grid_19: -3191370841139196236
+      Enemigo1_Atlas_Grid_2: -3862804346545615557
+      Enemigo1_Atlas_Grid_20: -4387261348659563691
+      Enemigo1_Atlas_Grid_21: -8333234427912215301
+      Enemigo1_Atlas_Grid_22: 6178681092607494319
+      Enemigo1_Atlas_Grid_23: -4382351633952794952
+      Enemigo1_Atlas_Grid_24: 5073896240482686888
+      Enemigo1_Atlas_Grid_25: -5016751748926923002
+      Enemigo1_Atlas_Grid_26: 4415923878092606457
+      Enemigo1_Atlas_Grid_27: -8520123106290386785
+      Enemigo1_Atlas_Grid_28: -5265103721062327308
+      Enemigo1_Atlas_Grid_29: 1891705759132966582
+      Enemigo1_Atlas_Grid_3: 3792750800464147967
+      Enemigo1_Atlas_Grid_30: -2463510659887500549
+      Enemigo1_Atlas_Grid_31: -1040835746062238141
+      Enemigo1_Atlas_Grid_32: 5158203665069636239
+      Enemigo1_Atlas_Grid_33: -461518736159776752
+      Enemigo1_Atlas_Grid_34: 1909521348123827270
+      Enemigo1_Atlas_Grid_4: 5434074256310654667
+      Enemigo1_Atlas_Grid_5: -6418332433602692844
+      Enemigo1_Atlas_Grid_6: 3325971990588094895
+      Enemigo1_Atlas_Grid_7: -5491675199408913027
+      Enemigo1_Atlas_Grid_8: 1708319484371520874
+      Enemigo1_Atlas_Grid_9: -6140843595494064794
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

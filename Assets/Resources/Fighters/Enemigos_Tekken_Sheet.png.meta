@@ -1,0 +1,1768 @@
+fileFormatVersion: 2
+guid: 2cfc834678d0149408a37215346bc4cf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8939617944886573319
+    second: Enemigos_Tekken_Sheet_0
+  - first:
+      213: 3225675758936411374
+    second: Enemigos_Tekken_Sheet_1
+  - first:
+      213: 5996619658729923806
+    second: Enemigos_Tekken_Sheet_2
+  - first:
+      213: 7649220525209729066
+    second: Enemigos_Tekken_Sheet_3
+  - first:
+      213: 7802940258974448773
+    second: Enemigos_Tekken_Sheet_4
+  - first:
+      213: -414243477820530796
+    second: Enemigos_Tekken_Sheet_5
+  - first:
+      213: -6209188431307960980
+    second: Enemigos_Tekken_Sheet_6
+  - first:
+      213: 8004023018029620759
+    second: Enemigos_Tekken_Sheet_7
+  - first:
+      213: -1789718977624847981
+    second: Enemigos_Tekken_Sheet_8
+  - first:
+      213: -783913304531960016
+    second: Enemigos_Tekken_Sheet_9
+  - first:
+      213: 2393032767308842935
+    second: Enemigos_Tekken_Sheet_10
+  - first:
+      213: 7872454633592155845
+    second: Enemigos_Tekken_Sheet_11
+  - first:
+      213: -6694884800056327958
+    second: Enemigos_Tekken_Sheet_12
+  - first:
+      213: 719361609775994785
+    second: Enemigos_Tekken_Sheet_13
+  - first:
+      213: -3527584413005069108
+    second: Enemigos_Tekken_Sheet_14
+  - first:
+      213: -1579751378461031292
+    second: Enemigos_Tekken_Sheet_15
+  - first:
+      213: 8987132703171575484
+    second: Enemigos_Tekken_Sheet_16
+  - first:
+      213: 7011915525912366571
+    second: Enemigos_Tekken_Sheet_17
+  - first:
+      213: -7396823131447966518
+    second: Enemigos_Tekken_Sheet_18
+  - first:
+      213: -1515722893567564550
+    second: Enemigos_Tekken_Sheet_19
+  - first:
+      213: 5880523705157492849
+    second: Enemigos_Tekken_Sheet_20
+  - first:
+      213: -496497976632722423
+    second: Enemigos_Tekken_Sheet_21
+  - first:
+      213: -4713950675876390440
+    second: Enemigos_Tekken_Sheet_22
+  - first:
+      213: -4982803345923442919
+    second: Enemigos_Tekken_Sheet_23
+  - first:
+      213: 2676009941734114056
+    second: Enemigos_Tekken_Sheet_24
+  - first:
+      213: -3268283764102646755
+    second: Enemigos_Tekken_Sheet_25
+  - first:
+      213: 4709250325933486214
+    second: Enemigos_Tekken_Sheet_26
+  - first:
+      213: 848751438078754653
+    second: Enemigos_Tekken_Sheet_27
+  - first:
+      213: -786532867464742344
+    second: Enemigos_Tekken_Sheet_28
+  - first:
+      213: -5450147850463013718
+    second: Enemigos_Tekken_Sheet_29
+  - first:
+      213: 3295460328554938367
+    second: Enemigos_Tekken_Sheet_30
+  - first:
+      213: -3607819366284224192
+    second: Enemigos_Tekken_Sheet_31
+  - first:
+      213: -373442511313764023
+    second: Enemigos_Tekken_Sheet_32
+  - first:
+      213: 6519108458973594696
+    second: Enemigos_Tekken_Sheet_33
+  - first:
+      213: -3001274670645889228
+    second: Enemigos_Tekken_Sheet_34
+  - first:
+      213: -5342960103543268332
+    second: Enemigos_Tekken_Sheet_35
+  - first:
+      213: -3837949867562190293
+    second: Enemigos_Tekken_Sheet_36
+  - first:
+      213: -7917134370485770342
+    second: Enemigos_Tekken_Sheet_37
+  - first:
+      213: -4182742252246009466
+    second: Enemigos_Tekken_Sheet_38
+  - first:
+      213: -9144697165662681867
+    second: Enemigos_Tekken_Sheet_39
+  - first:
+      213: 939847497641534450
+    second: Enemigos_Tekken_Sheet_40
+  - first:
+      213: -4052432871334664019
+    second: Enemigos_Tekken_Sheet_41
+  - first:
+      213: 5196291209048306057
+    second: Enemigos_Tekken_Sheet_42
+  - first:
+      213: 8669589810950971727
+    second: Enemigos_Tekken_Sheet_43
+  - first:
+      213: -7276271823589700658
+    second: Enemigos_Tekken_Sheet_44
+  - first:
+      213: -6110681298857145235
+    second: Enemigos_Tekken_Sheet_45
+  - first:
+      213: -7020630123004016973
+    second: Enemigos_Tekken_Sheet_46
+  - first:
+      213: 920046098429450961
+    second: Enemigos_Tekken_Sheet_47
+  - first:
+      213: -3199368551633077421
+    second: Enemigos_Tekken_Sheet_48
+  - first:
+      213: 4333906266753283293
+    second: Enemigos_Tekken_Sheet_49
+  - first:
+      213: -4386206463262110435
+    second: Enemigos_Tekken_Sheet_50
+  - first:
+      213: -7791199683494617737
+    second: Enemigos_Tekken_Sheet_51
+  - first:
+      213: -7502031707673266207
+    second: Enemigos_Tekken_Sheet_52
+  - first:
+      213: 82299390451382329
+    second: Enemigos_Tekken_Sheet_53
+  - first:
+      213: 1567672506282319141
+    second: Enemigos_Tekken_Sheet_54
+  - first:
+      213: 9213768216713872786
+    second: Enemigos_Tekken_Sheet_55
+  - first:
+      213: 598302219531411680
+    second: Enemigos_Tekken_Sheet_56
+  - first:
+      213: -5215650854001151476
+    second: Enemigos_Tekken_Sheet_57
+  - first:
+      213: 6867622723422047157
+    second: Enemigos_Tekken_Sheet_58
+  - first:
+      213: -3741377497463896081
+    second: Enemigos_Tekken_Sheet_59
+  - first:
+      213: -4953103462850641542
+    second: Enemigos_Tekken_Sheet_60
+  - first:
+      213: -1509101993314793719
+    second: Enemigos_Tekken_Sheet_61
+  - first:
+      213: -1577506115512997740
+    second: Enemigos_Tekken_Sheet_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 564
+        width: 56
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709fba02827ef0c70800000000000000
+      internalID: 8939617944886573319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 565
+        width: 57
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec4efb2307e3cc20800000000000000
+      internalID: 3225675758936411374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 564
+        width: 58
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed4a8b3eec5483350800000000000000
+      internalID: 5996619658729923806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 565
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a28b0c55a8d772a60800000000000000
+      internalID: 7649220525209729066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 565
+        width: 72
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c34c3e2dc994c60800000000000000
+      internalID: 7802940258974448773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 566
+        width: 56
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f1cfd60cf404af0800000000000000
+      internalID: -414243477820530796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 567
+        width: 71
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d8c68f40884d9a0800000000000000
+      internalID: -6209188431307960980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 564
+        width: 65
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e94bb1780041f60800000000000000
+      internalID: 8004023018029620759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 564
+        width: 61
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39945ea7214a927e0800000000000000
+      internalID: -1789718977624847981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 565
+        width: 57
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f7bacb00bfe15f0800000000000000
+      internalID: -783913304531960016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 566
+        width: 58
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7405f7f92c53120800000000000000
+      internalID: 2393032767308842935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 564
+        width: 76
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce63a977c3904d60800000000000000
+      internalID: 7872454633592155845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 453
+        width: 52
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae00b70debdf613a0800000000000000
+      internalID: -6694884800056327958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 454
+        width: 54
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a750cf929fabf900800000000000000
+      internalID: 719361609775994785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 454
+        width: 148
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4c0a39aa08b0fc0800000000000000
+      internalID: -3527584413005069108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 452
+        width: 47
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484856dbd78931ae0800000000000000
+      internalID: -1579751378461031292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 452
+        width: 45
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe76d1e395b8bc70800000000000000
+      internalID: 8987132703171575484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 453
+        width: 53
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed8d0525045f4160800000000000000
+      internalID: 7011915525912366571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 453
+        width: 53
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4c6af4d84395990800000000000000
+      internalID: -7396823131447966518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 453
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af46af61f0217fae0800000000000000
+      internalID: -1515722893567564550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 452
+        width: 48
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1702d2b4721db9150800000000000000
+      internalID: 5880523705157492849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 451
+        width: 48
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c3b1788b51c19f0800000000000000
+      internalID: -496497976632722423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 451
+        width: 67
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9dcabf5dea49eb0800000000000000
+      internalID: -4713950675876390440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 353
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917fa94c1c689dab0800000000000000
+      internalID: -4982803345923442919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 353
+        width: 61
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 803c9782dd8132520800000000000000
+      internalID: 2676009941734114056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 354
+        width: 59
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d143c7f8b39b4a2d0800000000000000
+      internalID: -3268283764102646755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 354
+        width: 56
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68078a3883e9a5140800000000000000
+      internalID: 4709250325933486214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 353
+        width: 66
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f3941afee57cb00800000000000000
+      internalID: 848751438078754653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 356
+        width: 80
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a3896368ca515f0800000000000000
+      internalID: -786532867464742344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 357
+        width: 110
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa41bc7f76f2d54b0800000000000000
+      internalID: -5450147850463013718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 353
+        width: 108
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fffb8ee65b3dbbd20800000000000000
+      internalID: 3295460328554938367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 230
+        width: 60
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0499ad2c6637eedc0800000000000000
+      internalID: -3607819366284224192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 229
+        width: 59
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9410d19b30441daf0800000000000000
+      internalID: -373442511313764023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 230
+        width: 59
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8448d5d8a96887a50800000000000000
+      internalID: 6519108458973594696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 230
+        width: 61
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43736c6a6945956d0800000000000000
+      internalID: -3001274670645889228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 230
+        width: 63
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c1833181ef9d5b0800000000000000
+      internalID: -5342960103543268332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 231
+        width: 67
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ab2360eecdcbac0800000000000000
+      internalID: -3837949867562190293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 231
+        width: 60
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97e820ac30b02290800000000000000
+      internalID: -7917134370485770342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 231
+        width: 71
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689fbdb251ae3f5c0800000000000000
+      internalID: -4182742252246009466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 231
+        width: 64
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f48726e062871180800000000000000
+      internalID: -9144697165662681867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 231
+        width: 65
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3a6ffc1520b0d00800000000000000
+      internalID: 939847497641534450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 231
+        width: 76
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da82bf336cdd2c7c0800000000000000
+      internalID: -4052432871334664019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 232
+        width: 83
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9813fc0d25fec1840800000000000000
+      internalID: 5196291209048306057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 114
+        width: 66
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f412416eff1905870800000000000000
+      internalID: 8669589810950971727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 113
+        width: 66
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb80c9e35d750b90800000000000000
+      internalID: -7276271823589700658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_45
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 113
+        width: 66
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c4ff50cbf723ba0800000000000000
+      internalID: -6110681298857145235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_46
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 113
+        width: 94
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b640fa9916b19e90800000000000000
+      internalID: -7020630123004016973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_47
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 111
+        width: 49
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da1fd94d09a4cc00800000000000000
+      internalID: 920046098429450961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_48
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 111
+        width: 51
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35bba56d04f8993d0800000000000000
+      internalID: -3199368551633077421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_49
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 111
+        width: 50
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd43baf99c0252c30800000000000000
+      internalID: 4333906266753283293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_50
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 110
+        width: 55
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d4db5f5701123c0800000000000000
+      internalID: -4386206463262110435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_51
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 110
+        width: 62
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77dda2bda2910e390800000000000000
+      internalID: -7791199683494617737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_52
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 110
+        width: 58
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7fa6ac8ed63e790800000000000000
+      internalID: -7502031707673266207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_53
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 110
+        width: 56
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938f51d0cd2642100800000000000000
+      internalID: 82299390451382329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_54
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 111
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d9a1da6dd71c510800000000000000
+      internalID: 1567672506282319141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_55
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 13
+        width: 67
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295c3006061eddf70800000000000000
+      internalID: 9213768216713872786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_56
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 13
+        width: 60
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e06f7fd2b89d4800800000000000000
+      internalID: 598302219531411680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_57
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 13
+        width: 60
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c027cc69e294e97b0800000000000000
+      internalID: -5215650854001151476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_58
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 13
+        width: 55
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbc8f01b72be4f50800000000000000
+      internalID: 6867622723422047157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_59
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 13
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7460d1df4f31cc0800000000000000
+      internalID: -3741377497463896081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_60
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 14
+        width: 77
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71c709a4aa034bb0800000000000000
+      internalID: -4953103462850641542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_61
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 14
+        width: 122
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90743ae8bb79e0be0800000000000000
+      internalID: -1509101993314793719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemigos_Tekken_Sheet_62
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 13
+        width: 103
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49867d1cb829b1ae0800000000000000
+      internalID: -1577506115512997740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Enemigos_Tekken_Sheet_0: 8939617944886573319
+      Enemigos_Tekken_Sheet_1: 3225675758936411374
+      Enemigos_Tekken_Sheet_10: 2393032767308842935
+      Enemigos_Tekken_Sheet_11: 7872454633592155845
+      Enemigos_Tekken_Sheet_12: -6694884800056327958
+      Enemigos_Tekken_Sheet_13: 719361609775994785
+      Enemigos_Tekken_Sheet_14: -3527584413005069108
+      Enemigos_Tekken_Sheet_15: -1579751378461031292
+      Enemigos_Tekken_Sheet_16: 8987132703171575484
+      Enemigos_Tekken_Sheet_17: 7011915525912366571
+      Enemigos_Tekken_Sheet_18: -7396823131447966518
+      Enemigos_Tekken_Sheet_19: -1515722893567564550
+      Enemigos_Tekken_Sheet_2: 5996619658729923806
+      Enemigos_Tekken_Sheet_20: 5880523705157492849
+      Enemigos_Tekken_Sheet_21: -496497976632722423
+      Enemigos_Tekken_Sheet_22: -4713950675876390440
+      Enemigos_Tekken_Sheet_23: -4982803345923442919
+      Enemigos_Tekken_Sheet_24: 2676009941734114056
+      Enemigos_Tekken_Sheet_25: -3268283764102646755
+      Enemigos_Tekken_Sheet_26: 4709250325933486214
+      Enemigos_Tekken_Sheet_27: 848751438078754653
+      Enemigos_Tekken_Sheet_28: -786532867464742344
+      Enemigos_Tekken_Sheet_29: -5450147850463013718
+      Enemigos_Tekken_Sheet_3: 7649220525209729066
+      Enemigos_Tekken_Sheet_30: 3295460328554938367
+      Enemigos_Tekken_Sheet_31: -3607819366284224192
+      Enemigos_Tekken_Sheet_32: -373442511313764023
+      Enemigos_Tekken_Sheet_33: 6519108458973594696
+      Enemigos_Tekken_Sheet_34: -3001274670645889228
+      Enemigos_Tekken_Sheet_35: -5342960103543268332
+      Enemigos_Tekken_Sheet_36: -3837949867562190293
+      Enemigos_Tekken_Sheet_37: -7917134370485770342
+      Enemigos_Tekken_Sheet_38: -4182742252246009466
+      Enemigos_Tekken_Sheet_39: -9144697165662681867
+      Enemigos_Tekken_Sheet_4: 7802940258974448773
+      Enemigos_Tekken_Sheet_40: 939847497641534450
+      Enemigos_Tekken_Sheet_41: -4052432871334664019
+      Enemigos_Tekken_Sheet_42: 5196291209048306057
+      Enemigos_Tekken_Sheet_43: 8669589810950971727
+      Enemigos_Tekken_Sheet_44: -7276271823589700658
+      Enemigos_Tekken_Sheet_45: -6110681298857145235
+      Enemigos_Tekken_Sheet_46: -7020630123004016973
+      Enemigos_Tekken_Sheet_47: 920046098429450961
+      Enemigos_Tekken_Sheet_48: -3199368551633077421
+      Enemigos_Tekken_Sheet_49: 4333906266753283293
+      Enemigos_Tekken_Sheet_5: -414243477820530796
+      Enemigos_Tekken_Sheet_50: -4386206463262110435
+      Enemigos_Tekken_Sheet_51: -7791199683494617737
+      Enemigos_Tekken_Sheet_52: -7502031707673266207
+      Enemigos_Tekken_Sheet_53: 82299390451382329
+      Enemigos_Tekken_Sheet_54: 1567672506282319141
+      Enemigos_Tekken_Sheet_55: 9213768216713872786
+      Enemigos_Tekken_Sheet_56: 598302219531411680
+      Enemigos_Tekken_Sheet_57: -5215650854001151476
+      Enemigos_Tekken_Sheet_58: 6867622723422047157
+      Enemigos_Tekken_Sheet_59: -3741377497463896081
+      Enemigos_Tekken_Sheet_6: -6209188431307960980
+      Enemigos_Tekken_Sheet_60: -4953103462850641542
+      Enemigos_Tekken_Sheet_61: -1509101993314793719
+      Enemigos_Tekken_Sheet_62: -1577506115512997740
+      Enemigos_Tekken_Sheet_7: 8004023018029620759
+      Enemigos_Tekken_Sheet_8: -1789718977624847981
+      Enemigos_Tekken_Sheet_9: -783913304531960016
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

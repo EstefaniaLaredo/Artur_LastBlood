@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: 4c17453d24524c34090717ed733feb73
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2480675693510722100
+    second: Calle_Enemigo1_Grid_0
+  - first:
+      213: -8759426787756365896
+    second: Calle_Enemigo1_Grid_1
+  - first:
+      213: -6695478636145878161
+    second: Calle_Enemigo1_Grid_2
+  - first:
+      213: 2411901011056769480
+    second: Calle_Enemigo1_Grid_3
+  - first:
+      213: -8307114627166760266
+    second: Calle_Enemigo1_Grid_4
+  - first:
+      213: 2627128138622628234
+    second: Calle_Enemigo1_Grid_5
+  - first:
+      213: -2744452719364344850
+    second: Calle_Enemigo1_Grid_6
+  - first:
+      213: -5793573149470497531
+    second: Calle_Enemigo1_Grid_7
+  - first:
+      213: 5411842543168677200
+    second: Calle_Enemigo1_Grid_8
+  - first:
+      213: -1538288707462439410
+    second: Calle_Enemigo1_Grid_9
+  - first:
+      213: -4439603645196304922
+    second: Calle_Enemigo1_Grid_10
+  - first:
+      213: -6810222337790846346
+    second: Calle_Enemigo1_Grid_11
+  - first:
+      213: 1686903306713190147
+    second: Calle_Enemigo1_Grid_12
+  - first:
+      213: 6680203568098903111
+    second: Calle_Enemigo1_Grid_13
+  - first:
+      213: 5050944630103762807
+    second: Calle_Enemigo1_Grid_14
+  - first:
+      213: 1181669580404060247
+    second: Calle_Enemigo1_Grid_15
+  - first:
+      213: 459065835161096201
+    second: Calle_Enemigo1_Grid_16
+  - first:
+      213: 4242269532386037893
+    second: Calle_Enemigo1_Grid_17
+  - first:
+      213: 6158786507985954855
+    second: Calle_Enemigo1_Grid_18
+  - first:
+      213: 2135283791995683296
+    second: Calle_Enemigo1_Grid_19
+  - first:
+      213: -6543717640800772246
+    second: Calle_Enemigo1_Grid_20
+  - first:
+      213: -6470094346926961195
+    second: Calle_Enemigo1_Grid_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_0
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 163
+        width: 82
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdf855999ed29dd0800000000000000
+      internalID: -2480675693510722100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_1
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 163
+        width: 72
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7adb7feb3407680800000000000000
+      internalID: -8759426787756365896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_2
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 163
+        width: 72
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6bde4397a1e413a0800000000000000
+      internalID: -6695478636145878161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_3
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 163
+        width: 74
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9b175d03bc87120800000000000000
+      internalID: 2411901011056769480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_4
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 163
+        width: 105
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b21643724337bc80800000000000000
+      internalID: -8307114627166760266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_5
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 163
+        width: 111
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81f80a7f1f657420800000000000000
+      internalID: 2627128138622628234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_6
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 163
+        width: 89
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3fe6fdaceb9e9d0800000000000000
+      internalID: -2744452719364344850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_7
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 163
+        width: 65
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505e19d8ae7199fa0800000000000000
+      internalID: -5793573149470497531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_8
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 163
+        width: 58
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0556aedae1aba1b40800000000000000
+      internalID: 5411842543168677200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_9
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 163
+        width: 115
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ed4bd1296e6aae0800000000000000
+      internalID: -1538288707462439410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_10
+      rect:
+        serializedVersion: 2
+        x: 1622
+        y: 163
+        width: 118
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed7b88b10c5362c0800000000000000
+      internalID: -4439603645196304922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_11
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 163
+        width: 75
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67adb8aadda3d71a0800000000000000
+      internalID: -6810222337790846346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_12
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 3
+        width: 124
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f421fae95196710800000000000000
+      internalID: 1686903306713190147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_13
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 3
+        width: 134
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74405df70c9d4bc50800000000000000
+      internalID: 6680203568098903111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_14
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 3
+        width: 131
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7776089416f881640800000000000000
+      internalID: 5050944630103762807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_15
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 3
+        width: 123
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7507eddf832266010800000000000000
+      internalID: 1181669580404060247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_16
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 3
+        width: 130
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9009b41e1fdee5600800000000000000
+      internalID: 459065835161096201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_17
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 3
+        width: 112
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5801557c9a19fda30800000000000000
+      internalID: 4242269532386037893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_18
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 3
+        width: 69
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728a8f7c2b7687550800000000000000
+      internalID: 6158786507985954855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_19
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 3
+        width: 79
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e14d8cab4d02ad10800000000000000
+      internalID: 2135283791995683296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_20
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 3
+        width: 87
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fdc9dc97b0035a0800000000000000
+      internalID: -6543717640800772246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calle_Enemigo1_Grid_21
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 3
+        width: 79
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ddc724b87b9536a0800000000000000
+      internalID: -6470094346926961195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Calle_Enemigo1_Grid_0: -2480675693510722100
+      Calle_Enemigo1_Grid_1: -8759426787756365896
+      Calle_Enemigo1_Grid_10: -4439603645196304922
+      Calle_Enemigo1_Grid_11: -6810222337790846346
+      Calle_Enemigo1_Grid_12: 1686903306713190147
+      Calle_Enemigo1_Grid_13: 6680203568098903111
+      Calle_Enemigo1_Grid_14: 5050944630103762807
+      Calle_Enemigo1_Grid_15: 1181669580404060247
+      Calle_Enemigo1_Grid_16: 459065835161096201
+      Calle_Enemigo1_Grid_17: 4242269532386037893
+      Calle_Enemigo1_Grid_18: 6158786507985954855
+      Calle_Enemigo1_Grid_19: 2135283791995683296
+      Calle_Enemigo1_Grid_2: -6695478636145878161
+      Calle_Enemigo1_Grid_20: -6543717640800772246
+      Calle_Enemigo1_Grid_21: -6470094346926961195
+      Calle_Enemigo1_Grid_3: 2411901011056769480
+      Calle_Enemigo1_Grid_4: -8307114627166760266
+      Calle_Enemigo1_Grid_5: 2627128138622628234
+      Calle_Enemigo1_Grid_6: -2744452719364344850
+      Calle_Enemigo1_Grid_7: -5793573149470497531
+      Calle_Enemigo1_Grid_8: 5411842543168677200
+      Calle_Enemigo1_Grid_9: -1538288707462439410
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

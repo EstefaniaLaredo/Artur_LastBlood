@@ -1,0 +1,10 @@
+CÓMO PERSONALIZAR LAS CINEMÁTICAS (ESTILO THE LAST OF US):
+
+Si quieres poner tus propias ilustraciones, capturas o fotos para los 3 planos de las cinemáticas de Mila:
+1. Guarda tus imágenes .png en esta carpeta (Assets/Resources/Cutscenes/) con estos nombres:
+   - Recuerdo_1.png  (Primer plano de la cinemática)
+   - Recuerdo_2.png  (Segundo plano de la cinemática)
+   - Recuerdo_3.png  (Tercer plano de la cinemática)
+2. En Unity, selecciona las imágenes y en el Inspector pon "Texture Type: Sprite (2D and UI)".
+3. El sistema les aplicará automáticamente el zoom lento de cámara (Ken Burns), las bandas negras de cine y los subtítulos con voz/máquina de escribir.
+

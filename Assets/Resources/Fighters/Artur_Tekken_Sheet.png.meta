@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: 2cdabd2ed0262cc41a6aa24ec4a85ab4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2737995452691987528
+    second: Artur_Tekken_Sheet_0
+  - first:
+      213: -3217301210831928260
+    second: Artur_Tekken_Sheet_1
+  - first:
+      213: 3096961258599836536
+    second: Artur_Tekken_Sheet_2
+  - first:
+      213: 4376227728090907028
+    second: Artur_Tekken_Sheet_3
+  - first:
+      213: -5248568759682519010
+    second: Artur_Tekken_Sheet_4
+  - first:
+      213: -291847210882627873
+    second: Artur_Tekken_Sheet_5
+  - first:
+      213: -7299006300047721741
+    second: Artur_Tekken_Sheet_6
+  - first:
+      213: -5557358030561374549
+    second: Artur_Tekken_Sheet_7
+  - first:
+      213: -2146787998964065753
+    second: Artur_Tekken_Sheet_8
+  - first:
+      213: -131749915137954706
+    second: Artur_Tekken_Sheet_9
+  - first:
+      213: 2465304056304652864
+    second: Artur_Tekken_Sheet_10
+  - first:
+      213: 1557109343271851977
+    second: Artur_Tekken_Sheet_11
+  - first:
+      213: 854326567364180183
+    second: Artur_Tekken_Sheet_12
+  - first:
+      213: -7145021043632661198
+    second: Artur_Tekken_Sheet_13
+  - first:
+      213: -597207763403543936
+    second: Artur_Tekken_Sheet_14
+  - first:
+      213: 362514092208573741
+    second: Artur_Tekken_Sheet_15
+  - first:
+      213: 5341443336522807309
+    second: Artur_Tekken_Sheet_16
+  - first:
+      213: -5876592269670582275
+    second: Artur_Tekken_Sheet_17
+  - first:
+      213: -1378421530788861468
+    second: Artur_Tekken_Sheet_18
+  - first:
+      213: -4747032495084607236
+    second: Artur_Tekken_Sheet_19
+  - first:
+      213: 7506667289593712024
+    second: Artur_Tekken_Sheet_20
+  - first:
+      213: -6222964153103161091
+    second: Artur_Tekken_Sheet_21
+  - first:
+      213: 2341151513903108980
+    second: Artur_Tekken_Sheet_22
+  - first:
+      213: -8771094300150791867
+    second: Artur_Tekken_Sheet_23
+  - first:
+      213: 5267027085210639396
+    second: Artur_Tekken_Sheet_24
+  - first:
+      213: -1527732710648591631
+    second: Artur_Tekken_Sheet_25
+  - first:
+      213: 5813837274676504827
+    second: Artur_Tekken_Sheet_26
+  - first:
+      213: 6364554171229192864
+    second: Artur_Tekken_Sheet_27
+  - first:
+      213: -2040064874762597374
+    second: Artur_Tekken_Sheet_28
+  - first:
+      213: 2433462433744808448
+    second: Artur_Tekken_Sheet_29
+  - first:
+      213: -6324533461290459708
+    second: Artur_Tekken_Sheet_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 471
+        width: 73
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b3c8ad64afa00ad0800000000000000
+      internalID: -2737995452691987528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 471
+        width: 73
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34cde04899d953d0800000000000000
+      internalID: -3217301210831928260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 471
+        width: 67
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b6df53bdd9afa20800000000000000
+      internalID: 3096961258599836536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 471
+        width: 71
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491c215beeb7bbc30800000000000000
+      internalID: 4376227728090907028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 478
+        width: 76
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1039eb65865927b0800000000000000
+      internalID: -5248568759682519010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 478
+        width: 81
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd607aa028623fbf0800000000000000
+      internalID: -291847210882627873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 478
+        width: 81
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa31502178b4ba90800000000000000
+      internalID: -7299006300047721741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 480
+        width: 87
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae89bab05c40e2b0800000000000000
+      internalID: -5557358030561374549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 477
+        width: 68
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72adca960b31532e0800000000000000
+      internalID: -2146787998964065753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 477
+        width: 76
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ca305762eeb2ef0800000000000000
+      internalID: -131749915137954706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 477
+        width: 74
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0425e5b3af4863220800000000000000
+      internalID: 2465304056304652864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 477
+        width: 81
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c71922a2b6fb9510800000000000000
+      internalID: 1557109343271851977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 297
+        width: 72
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8bbe19c7d2bdb00800000000000000
+      internalID: 854326567364180183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 298
+        width: 79
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d959d7739c7dc90800000000000000
+      internalID: -7145021043632661198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 300
+        width: 93
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ae93d04ba46b7f0800000000000000
+      internalID: -597207763403543936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 300
+        width: 84
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d4a2c65a8e70500800000000000000
+      internalID: 362514092208573741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 299
+        width: 93
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d08b1551a6e902a40800000000000000
+      internalID: 5341443336522807309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 297
+        width: 266
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df77a7c5776227ea0800000000000000
+      internalID: -5876592269670582275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 298
+        width: 70
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e96492cbecdedce0800000000000000
+      internalID: -1378421530788861468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 298
+        width: 75
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8ee39b8172f1eb0800000000000000
+      internalID: -4747032495084607236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 299
+        width: 70
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d074bb02a0d2860800000000000000
+      internalID: 7506667289593712024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 299
+        width: 70
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8eb4cc21793a9a0800000000000000
+      internalID: -6222964153103161091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 96
+        width: 101
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473109fd5e07d7020800000000000000
+      internalID: 2341151513903108980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 96
+        width: 86
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5410f0c8430d64680800000000000000
+      internalID: -8771094300150791867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 96
+        width: 88
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c57546a3d381940800000000000000
+      internalID: 5267027085210639396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 95
+        width: 93
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1facb06a1376ccae0800000000000000
+      internalID: -1527732710648591631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 91
+        width: 86
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8a403c236eea050800000000000000
+      internalID: 5813837274676504827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 93
+        width: 83
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2c8d14c40735850800000000000000
+      internalID: 6364554171229192864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 92
+        width: 119
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c060d1ecb30b3e0800000000000000
+      internalID: -2040064874762597374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 95
+        width: 135
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00aed91c03565c120800000000000000
+      internalID: 2433462433744808448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artur_Tekken_Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 107
+        width: 154
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cdd5b5635eba38a0800000000000000
+      internalID: -6324533461290459708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Artur_Tekken_Sheet_0: -2737995452691987528
+      Artur_Tekken_Sheet_1: -3217301210831928260
+      Artur_Tekken_Sheet_10: 2465304056304652864
+      Artur_Tekken_Sheet_11: 1557109343271851977
+      Artur_Tekken_Sheet_12: 854326567364180183
+      Artur_Tekken_Sheet_13: -7145021043632661198
+      Artur_Tekken_Sheet_14: -597207763403543936
+      Artur_Tekken_Sheet_15: 362514092208573741
+      Artur_Tekken_Sheet_16: 5341443336522807309
+      Artur_Tekken_Sheet_17: -5876592269670582275
+      Artur_Tekken_Sheet_18: -1378421530788861468
+      Artur_Tekken_Sheet_19: -4747032495084607236
+      Artur_Tekken_Sheet_2: 3096961258599836536
+      Artur_Tekken_Sheet_20: 7506667289593712024
+      Artur_Tekken_Sheet_21: -6222964153103161091
+      Artur_Tekken_Sheet_22: 2341151513903108980
+      Artur_Tekken_Sheet_23: -8771094300150791867
+      Artur_Tekken_Sheet_24: 5267027085210639396
+      Artur_Tekken_Sheet_25: -1527732710648591631
+      Artur_Tekken_Sheet_26: 5813837274676504827
+      Artur_Tekken_Sheet_27: 6364554171229192864
+      Artur_Tekken_Sheet_28: -2040064874762597374
+      Artur_Tekken_Sheet_29: 2433462433744808448
+      Artur_Tekken_Sheet_3: 4376227728090907028
+      Artur_Tekken_Sheet_30: -6324533461290459708
+      Artur_Tekken_Sheet_4: -5248568759682519010
+      Artur_Tekken_Sheet_5: -291847210882627873
+      Artur_Tekken_Sheet_6: -7299006300047721741
+      Artur_Tekken_Sheet_7: -5557358030561374549
+      Artur_Tekken_Sheet_8: -2146787998964065753
+      Artur_Tekken_Sheet_9: -131749915137954706
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

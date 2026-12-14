@@ -42,6 +42,8 @@ public static class Phase2Builder
         // Gestores centrales
         LocationStateManager stateManager = root.AddComponent<LocationStateManager>();
         Phase2MissionManager missionManager = root.AddComponent<Phase2MissionManager>();
+        root.AddComponent<ProceduralAudioManager>();
+        root.AddComponent<StreetWeatherSystem>();
 
         // Jugador inicia en la Calle directamente frente al paso de peatones de su oficina
         Vector3 spawnCalle = new Vector3(-20f, -27f, 0f);
@@ -95,6 +97,14 @@ public static class Phase2Builder
             cajonSecretoVisual
         );
 
+        // Integrar automáticamente toda la expansión de la Fase 3 y del Acto II completo
+        Phase3Expansion.AsegurarExpansionFase3(root.transform);
+        Act2Stage1Expansion.AsegurarActo2Etapa1(root.transform);
+        Act2Stage2Expansion.AsegurarActo2Etapa2(root.transform);
+        Act2Stage3Expansion.AsegurarActo2Etapa3(root.transform);
+        Act2Stage4Expansion.AsegurarActo2Etapa4(root.transform);
+        Act2Stage5Expansion.AsegurarActo2Etapa5(root.transform);
+
         EditorSceneManager.SaveScene(escena, "Assets/Scenes/Main.unity");
         AssetDatabase.SaveAssets();
         Debug.Log("ARTUR: Fase 2 (Calles despejadas y arquitectura sin barreras) construida con éxito.");
@@ -122,7 +132,7 @@ public static class Phase2Builder
         jugador.AddComponent<PlayerInteraction>();
         jugador.AddComponent<PlayerCombat>();
         Health salud = jugador.AddComponent<Health>();
-        salud.Configurar(3);
+        salud.Configurar(5);
 
         return jugador;
     }
@@ -192,6 +202,8 @@ public static class Phase2Builder
         // Puerta Club: x = 24 (Hueco de 21.5 a 26.5)
         CrearMuro(calle.transform, "Fachada_3", new Vector2(13f, -16f), new Vector2(17f, .6f));
         CrearMuro(calle.transform, "Fachada_4", new Vector2(31.5f, -16f), new Vector2(10f, .6f));
+        // Muro continuo trasero detrás de las 3 puertas para que nunca se pueda caminar hacia lo negro
+        CrearMuro(calle.transform, "Muro_Calle_Norte_Cierre", new Vector2(0f, -14.8f), new Vector2(75f, .6f));
 
         // Pasos de peatones alineados exactamente con cada una de las 3 puertas
         CrearPasoPeatones(calle.transform, new Vector2(-20f, -25f)); // Lleva directo a la Oficina
@@ -301,6 +313,7 @@ public static class Phase2Builder
         CrearMuro(t, "Muro_Ofi_Norte", new Vector2(-20f, 22.2f), new Vector2(28f, .6f));
         CrearMuro(t, "Muro_Ofi_Oeste", new Vector2(-34.2f, 12f), new Vector2(.6f, 20f));
         CrearMuro(t, "Muro_Ofi_Este", new Vector2(-5.8f, 12f), new Vector2(.6f, 20f));
+        CrearMuro(t, "Muro_Ofi_Sur_Cierre", new Vector2(-20f, 1.4f), new Vector2(28.8f, .6f));
         // Sur con abertura de 5 m centrada en la puerta (x -22.5 a -17.5)
         CrearMuro(t, "Muro_Ofi_Sur_Izq", new Vector2(-28.25f, 1.8f), new Vector2(11.5f, .6f));
         CrearMuro(t, "Muro_Ofi_Sur_Der", new Vector2(-11.75f, 1.8f), new Vector2(11.5f, .6f));
@@ -474,6 +487,7 @@ public static class Phase2Builder
         CrearMuro(almacen.transform, "Muro_Alm_Sur_Der", new Vector2(10f, 1.8f), new Vector2(14f, .6f));
         CrearMuro(almacen.transform, "Muro_Alm_Oeste", new Vector2(-12.2f, 13f), new Vector2(.6f, 22f));
         CrearMuro(almacen.transform, "Muro_Alm_Este", new Vector2(16.2f, 13f), new Vector2(.6f, 22f));
+        CrearMuro(almacen.transform, "Muro_Alm_Sur_Cierre", new Vector2(2f, 1.4f), new Vector2(28.8f, .6f));
 
         // Cajas de carga laterales bien espaciadas para dejar un pasillo central ancho de 6 metros
         CrearMueble(almacen.transform, "Cajas_Oeste_1", new Vector2(-7f, 18f), new Vector2(3f, 2.2f), new Color(.24f, .22f, .16f));
@@ -524,8 +538,8 @@ public static class Phase2Builder
             new DialogueLine("El Cuervo", "Neutraliza al guardia del fondo y abre el contenedor, Artur. El Club Vortex en la avenida es donde están los jefes.")
         };
         informante.Configurar("El Cuervo", "Informante Clandestino", lineasCuervo, repCuervo);
-        CrearEtiquetaMundo(almacen.transform, "Label_Cuervo", new Vector2(8f, 13.1f), "El Cuervo (Informante)", new Color(1f, 0.85f, 0.35f, 0.9f), 2.8f, 12);
-        CrearEtiquetaMundo(almacen.transform, "Label_Deposito", new Vector2(2f, 22.8f), "CONTENEDOR VIP", new Color(0.95f, 0.78f, 0.30f, 0.65f), 3.0f);
+        CrearEtiquetaMundo(almacen.transform, "Label_Cuervo", new Vector2(8f, 14.05f), "El Cuervo (Informante)", new Color(1f, 0.85f, 0.35f, 0.9f), 2.8f, 14);
+        CrearEtiquetaMundo(almacen.transform, "Label_Deposito", new Vector2(2f, 22.8f), "[E] CREDENCIAL / PASE VIP (PARA ENTRAR AL CLUB)", new Color(1f, 0.85f, 0.25f, 0.95f), 3.0f);
         CrearEtiquetaMundo(almacen.transform, "Label_Salida_Alm", new Vector2(2f, 1.1f), "[E] SALIDA A LA CALLE", new Color(0.95f, 0.78f, 0.35f, 0.85f), 2.8f);
 
         // Pista Principal: Contenedor con manifiesto y Pase VIP
@@ -581,6 +595,7 @@ public static class Phase2Builder
         CrearMuro(club.transform, "Muro_Club_Sur_Der", new Vector2(31f, 1.8f), new Vector2(14f, .6f));
         CrearMuro(club.transform, "Muro_Club_Oeste", new Vector2(9.8f, 13f), new Vector2(.6f, 22f));
         CrearMuro(club.transform, "Muro_Club_Este", new Vector2(38.2f, 13f), new Vector2(.6f, 22f));
+        CrearMuro(club.transform, "Muro_Club_Sur_Cierre", new Vector2(24f, 1.4f), new Vector2(28.8f, .6f));
 
         // Pista de baile central con luces neón
         CrearPistaBaileNeon(club.transform, new Vector2(24f, 12f));
@@ -631,7 +646,7 @@ public static class Phase2Builder
             new DialogueLine("Valeria", "Vuelve a tu oficina, Artur. Hay un compartimento secreto que Mila cerró antes de morir.")
         };
         valeria.Configurar("Valeria", "Antiguo Contacto", lineasValeria, repValeria);
-        CrearEtiquetaMundo(club.transform, "Label_Valeria", new Vector2(34f, 18.1f), "Valeria (Contacto)", new Color(1f, 0.45f, 0.80f, 0.9f), 2.8f, 12);
+        CrearEtiquetaMundo(club.transform, "Label_Valeria", new Vector2(34f, 19.05f), "Valeria (Contacto)", new Color(1f, 0.45f, 0.80f, 0.9f), 2.8f, 14);
         CrearEtiquetaMundo(club.transform, "Label_VIP", new Vector2(34f, 22.2f), "RESERVADO VIP", new Color(0.95f, 0.40f, 0.85f, 0.65f), 3.0f);
         CrearEtiquetaMundo(club.transform, "Label_Salida_Club", new Vector2(24f, 1.1f), "[E] SALIDA A LA CALLE", new Color(0.95f, 0.45f, 0.85f, 0.85f), 2.8f);
 
@@ -1005,6 +1020,10 @@ public static class Phase2Builder
 
         EvidenceJournal diario = diarioObject.AddComponent<EvidenceJournal>();
         diario.Configurar(panelDiario, diarioText);
+        DetectiveBoardUI.CrearEnPanel(panelDiario.transform).gameObject.SetActive(false);
+        ScreenTransitionUI.AsegurarInstancia();
+        MilaMemoryCutsceneUI.AsegurarInstancia();
+        StartMenuUI.CrearEnCanvas(canvasObject.transform);
     }
 
     private static TMP_Text CrearTextoRelativo(Transform parent, string nombre, TMP_FontAsset fuente, Vector2 posicion, Vector2 tamaño, float fontSize)
